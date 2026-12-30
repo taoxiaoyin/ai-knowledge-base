@@ -1,0 +1,24 @@
+{
+  "id": "github-20261230-013",
+  "title": "blader/humanizer",
+  "source": "github-trending",
+  "source_url": "https://github.com/blader/humanizer",
+  "collected_at": "2026-12-30T15:48:06.247795+00:00",
+  "published_at": "2026-12-30T14:41:50Z",
+  "summary": "blader/humanizer 是一个 Agent 技能，旨在去除文本中 AI 生成的痕迹，使输出更自然、更像人类写作。它通过特定的提示词或规则调整，减少 ChatGPT、Claude 等模型常见的模式化表达，提升文本的真实感。适用于内容创作、学术写作、营销文案等需要规避 AI 检测或提升可读性的场景，尤其适合集成到写作辅助 Agent 中。",
+  "tags": [
+    "agent",
+    "llm",
+    "prompt-engineering",
+    "open-source"
+  ],
+  "relevance_score": 0.85,
+  "confidence": 0.9,
+  "status": "published",
+  "tech_stack": [
+    "python"
+  ],
+  "innovation_point": "通过 Agent 技能系统化地消除 AI 写作特征，提升文本的人类自然度。",
+  "author": "blader",
+  "updated_at": "2026-12-30T15:48:56.032069+00:00"
+}

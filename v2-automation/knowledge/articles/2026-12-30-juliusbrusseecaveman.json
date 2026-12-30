@@ -1,0 +1,25 @@
+{
+  "id": "github-20261230-007",
+  "title": "JuliusBrussee/caveman",
+  "source": "github-trending",
+  "source_url": "https://github.com/JuliusBrussee/caveman",
+  "collected_at": "2026-12-30T15:48:06.247769+00:00",
+  "published_at": "2026-12-29T21:35:16Z",
+  "summary": "JuliusBrussee/caveman 是一个面向编码 Agent 的开源工具，通过 Skill 与本地代理压缩提示词和工具输出，显著减少 token 消耗，同时保证所有原始内容可恢复。其创新在于以极简表达换取更低推理成本，适用于 Claude Code 等编码 Agent 的高频交互场景，兼顾效率与可追溯性。",
+  "tags": [
+    "agent",
+    "llm",
+    "prompt-engineering",
+    "tool-use",
+    "open-source"
+  ],
+  "relevance_score": 0.88,
+  "confidence": 0.9,
+  "status": "published",
+  "tech_stack": [
+    "go"
+  ],
+  "innovation_point": "通过本地代理与 Skill 实现 token 压缩且原始内容可恢复，降低编码 Agent 的推理成本。",
+  "author": "JuliusBrussee",
+  "updated_at": "2026-12-30T15:48:56.032021+00:00"
+}

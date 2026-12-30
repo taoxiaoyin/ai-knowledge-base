@@ -1,0 +1,26 @@
+{
+  "id": "github-20261230-015",
+  "title": "headroomlabs-ai/headroom",
+  "source": "github-trending",
+  "source_url": "https://github.com/headroomlabs-ai/headroom",
+  "collected_at": "2026-12-30T15:48:06.247800+00:00",
+  "published_at": "2026-12-30T15:22:17Z",
+  "summary": "Headroom 是一个面向 LLM 应用的上下文压缩工具，可在工具输出、日志、文件和 RAG 分块进入模型前进行压缩，从而减少 token 消耗。它宣称在编码代理场景下可节省约 20% 的 token，对 JSON 数据可节省 60-95% 的 token，同时保持答案质量不变。项目以 Python 库、代理服务和 MCP 服务器三种形态提供，适用于 Claude Code 等编码代理、RAG 管道以及需要控制上下文长度和 API 成本的 LLM 应用场景。",
+  "tags": [
+    "llm",
+    "agent",
+    "mcp",
+    "rag",
+    "open-source"
+  ],
+  "relevance_score": 0.92,
+  "confidence": 0.88,
+  "status": "published",
+  "tech_stack": [
+    "python",
+    "mcp"
+  ],
+  "innovation_point": "在数据进入 LLM 前进行无损或近无损的上下文压缩，显著降低 token 消耗并保持输出质量。",
+  "author": "headroomlabs-ai",
+  "updated_at": "2026-12-30T15:48:56.032078+00:00"
+}

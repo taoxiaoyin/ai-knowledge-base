@@ -1,0 +1,27 @@
+{
+  "id": "github-20261230-018",
+  "title": "upstash/context7",
+  "source": "github-trending",
+  "source_url": "https://github.com/upstash/context7",
+  "collected_at": "2026-12-30T15:48:06.247808+00:00",
+  "published_at": "2026-12-30T14:42:51Z",
+  "summary": "Context7 是 Upstash 推出的开源平台，为 AI 编程代理提供实时、准确的文档上下文，解决 LLM 因训练数据陈旧而生成过时代码的问题。它通过 MCP 服务器协议将最新文档注入代理工作流，支持 vibe-coding 场景下的代码生成与工具调用，适用于需要高准确度 API 参考的 AI 辅助开发环境。",
+  "tags": [
+    "mcp",
+    "agent",
+    "llm",
+    "tool-use",
+    "open-source"
+  ],
+  "relevance_score": 0.92,
+  "confidence": 0.88,
+  "status": "published",
+  "tech_stack": [
+    "typescript",
+    "mcp",
+    "node.js"
+  ],
+  "innovation_point": "通过 MCP 协议为 AI 代理实时注入最新文档，消除 LLM 知识陈旧导致的代码生成错误。",
+  "author": "upstash",
+  "updated_at": "2026-12-30T15:48:56.032105+00:00"
+}

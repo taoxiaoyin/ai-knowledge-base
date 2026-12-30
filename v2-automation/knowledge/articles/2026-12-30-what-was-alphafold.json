@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261230-015",
+  "title": "What Was AlphaFold?",
+  "source": "rss:Lobsters AI/ML",
+  "source_url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+  "collected_at": "2026-12-30T15:48:07.440849+00:00",
+  "published_at": "2026-12-30T15:48:07.440849+00:00",
+  "summary": "该内容回顾了 AlphaFold 这一蛋白质结构预测模型，其核心创新在于将深度学习与生物信息学结合，通过端到端神经网络从氨基酸序列直接预测三维结构，并在 CASP 评测中达到实验级精度。AlphaFold 适用于结构生物学、药物发现和蛋白质功能研究等场景，显著加速了科学发现进程。",
+  "tags": [
+    "research-paper",
+    "benchmark",
+    "open-source"
+  ],
+  "relevance_score": 0.75,
+  "confidence": 0.8,
+  "status": "published",
+  "tech_stack": [
+    "python",
+    "tensorflow",
+    "pytorch"
+  ],
+  "innovation_point": "首次以深度学习端到端预测蛋白质三维结构，达到实验级精度并开源模型与数据库。",
+  "author": "Lobsters AI/ML",
+  "updated_at": "2026-12-30T15:48:56.032226+00:00"
+}

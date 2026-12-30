@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261230-016",
+  "title": "A Cascaded Approach to Duplex Problems",
+  "source": "rss:Lobsters AI/ML",
+  "source_url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+  "collected_at": "2026-12-30T15:48:07.440852+00:00",
+  "published_at": "2026-12-30T15:48:07.440852+00:00",
+  "summary": "该内容介绍了一种针对“双工问题”（Duplex Problems）的级联方法，核心思想是将复杂任务分解为多个阶段，通过级联多个模型或处理步骤来逐步解决。创新点在于采用级联架构替代单一模型，以提升在需要双向交互或复杂推理场景下的表现。该方法适用于对话系统、实时交互等需要处理双向信息流的AI应用场景。",
+  "tags": [
+    "llm",
+    "reasoning",
+    "multi-agent",
+    "research-paper"
+  ],
+  "relevance_score": 0.75,
+  "confidence": 0.65,
+  "status": "published",
+  "tech_stack": [],
+  "innovation_point": "提出级联式方法处理双工问题，通过多阶段分解提升复杂交互任务的处理能力。",
+  "author": "Lobsters AI/ML",
+  "updated_at": "2026-12-30T15:48:56.032231+00:00"
+}

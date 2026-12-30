@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261230-004",
+  "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
+  "source": "rss:Lobsters AI/ML",
+  "source_url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+  "collected_at": "2026-12-30T15:48:07.440809+00:00",
+  "published_at": "2026-12-30T15:48:07.440809+00:00",
+  "summary": "该内容是一场 CCC 技术演讲，主题是从零开始构建小型语言模型，强调模型虽小但具有独特个性与需求。核心在于不依赖大规模预训练，而是通过自建流程训练出可运行、可调试的微型 LLM，展示从数据准备、架构设计到训练部署的完整路径。创新点在于以“小而怪、有需求”的视角重新审视语言模型构建，适合教学、实验性研究以及资源受限场景下的模型原型开发。",
+  "tags": [
+    "llm",
+    "tutorial",
+    "open-source",
+    "research-paper"
+  ],
+  "relevance_score": 0.92,
+  "confidence": 0.85,
+  "status": "published",
+  "tech_stack": [
+    "python"
+  ],
+  "innovation_point": "以极简自建流程训练具有个性特征的小型语言模型，降低 LLM 构建门槛并强调可调试性。",
+  "author": "Lobsters AI/ML",
+  "updated_at": "2026-12-30T15:48:56.032144+00:00"
+}

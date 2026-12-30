@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261230-020",
+  "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+  "source": "rss:Lobsters AI/ML",
+  "source_url": "https://www.namtao.com/it-s-not-wasted-data",
+  "collected_at": "2026-12-30T15:48:07.440865+00:00",
+  "published_at": "2026-12-30T15:48:07.440865+00:00",
+  "summary": "该文章探讨了人类训练数据与AI训练数据的本质差异，指出为人类设计的学习材料（如教科书、练习题）并不适合直接用于AI训练，因为AI需要的是大规模、多样化的原始数据而非结构化教学数据。文章分析了这种差异对数据收集、标注和模型训练策略的影响，强调应重新审视数据利用方式，避免将人类教学逻辑套用于AI训练。适用于数据工程、模型预训练和数据集构建等场景。",
+  "tags": [
+    "llm",
+    "dataset",
+    "fine-tuning",
+    "research-paper"
+  ],
+  "relevance_score": 0.85,
+  "confidence": 0.75,
+  "status": "published",
+  "tech_stack": [],
+  "innovation_point": "揭示了人类教学数据与AI训练数据在结构和用途上的根本差异，提出不应简单复用人类学习材料来训练AI。",
+  "author": "Lobsters AI/ML",
+  "updated_at": "2026-12-30T15:48:56.032253+00:00"
+}

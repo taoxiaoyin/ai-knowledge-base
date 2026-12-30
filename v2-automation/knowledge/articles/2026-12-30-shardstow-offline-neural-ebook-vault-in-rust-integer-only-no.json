@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261230-006",
+  "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+  "source": "rss:Lobsters AI/ML",
+  "source_url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+  "collected_at": "2026-12-30T15:48:07.440818+00:00",
+  "published_at": "2026-12-30T15:48:07.440818+00:00",
+  "summary": "ShardStow 是一个用 Rust 编写的离线神经电子书库，采用纯整数运算且不使用 mmap，旨在实现低资源、高安全性的本地化 AI 推理。其创新点在于通过整数化神经网络和分片存储技术，在无内存映射的情况下高效管理电子书数据，适合边缘设备、隐私敏感场景或离线知识库应用。",
+  "tags": [
+    "open-source",
+    "deployment",
+    "llm",
+    "rag"
+  ],
+  "relevance_score": 0.75,
+  "confidence": 0.8,
+  "status": "published",
+  "tech_stack": [
+    "rust"
+  ],
+  "innovation_point": "纯整数运算与无 mmap 的分片存储设计，实现离线神经电子书库的高效本地推理。",
+  "author": "Lobsters AI/ML",
+  "updated_at": "2026-12-30T15:48:56.032153+00:00"
+}

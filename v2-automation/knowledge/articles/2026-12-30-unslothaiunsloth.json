@@ -1,0 +1,28 @@
+{
+  "id": "github-20261230-014",
+  "title": "unslothai/unsloth",
+  "source": "github-trending",
+  "source_url": "https://github.com/unslothai/unsloth",
+  "collected_at": "2026-12-30T15:48:06.247798+00:00",
+  "published_at": "2026-12-30T15:47:27Z",
+  "summary": "Unsloth 是一个开源 Python 框架，专注于在本地高效运行和训练大语言模型与扩散模型，支持 GGUF、MLX 格式以及 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等多种主流模型。其核心创新在于通过底层优化显著降低显存占用并提升微调速度，使消费级硬件也能完成模型训练。适用于个人开发者、研究者进行本地 LLM 微调、推理部署及多模态模型实验。",
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "open-source",
+    "deployment",
+    "framework"
+  ],
+  "relevance_score": 0.95,
+  "confidence": 0.92,
+  "status": "published",
+  "tech_stack": [
+    "python",
+    "gguf",
+    "mlx",
+    "pytorch"
+  ],
+  "innovation_point": "通过底层算子与显存优化，在消费级硬件上实现 LLM 与扩散模型的高效本地微调和推理。",
+  "author": "unslothai",
+  "updated_at": "2026-12-30T15:48:56.032074+00:00"
+}

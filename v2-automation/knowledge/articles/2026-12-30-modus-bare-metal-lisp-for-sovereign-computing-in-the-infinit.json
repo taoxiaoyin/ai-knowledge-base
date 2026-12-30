@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261230-019",
+  "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+  "source": "rss:Lobsters AI/ML",
+  "source_url": "https://modus-lisp.github.io/",
+  "collected_at": "2026-12-30T15:48:07.440862+00:00",
+  "published_at": "2026-12-30T15:48:07.440862+00:00",
+  "summary": "该项目提出 modus，一种面向“主权计算”的裸机 Lisp 实现，强调在“无限零日未来”中通过极简、自包含的运行时环境实现自主可控的计算。其核心创新在于将 Lisp 语言直接运行于裸机之上，摆脱对操作系统和外部依赖的束缚，从而提升安全性与可审计性。适用于对安全性、可验证性和长期可维护性要求极高的边缘计算、嵌入式系统及自主代理场景。",
+  "tags": [
+    "open-source",
+    "security",
+    "deployment"
+  ],
+  "relevance_score": 0.35,
+  "confidence": 0.75,
+  "status": "published",
+  "tech_stack": [
+    "lisp",
+    "bare-metal"
+  ],
+  "innovation_point": "将 Lisp 语言直接运行于裸机环境，以极简自包含架构实现主权计算与安全可审计性。",
+  "author": "Lobsters AI/ML",
+  "updated_at": "2026-12-30T15:48:56.032249+00:00"
+}

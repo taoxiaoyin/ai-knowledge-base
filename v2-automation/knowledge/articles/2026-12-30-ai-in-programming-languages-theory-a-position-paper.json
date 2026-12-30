@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261230-011",
+  "title": "AI in programming languages theory: a position paper",
+  "source": "rss:Lobsters AI/ML",
+  "source_url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+  "collected_at": "2026-12-30T15:48:07.440838+00:00",
+  "published_at": "2026-12-30T15:48:07.440838+00:00",
+  "summary": "该论文是一篇立场论文，探讨人工智能（尤其是大语言模型）在编程语言理论领域的应用与影响。核心内容聚焦于AI如何辅助形式化语义、类型系统、程序验证与程序合成等理论研究，并讨论AI生成代码的可验证性与理论保证问题。创新点在于提出将编程语言理论作为AI代码生成可靠性的形式化基础，适用于程序语言研究、形式化方法及可信AI代码生成等场景。",
+  "tags": [
+    "llm",
+    "code-generation",
+    "research-paper",
+    "reasoning"
+  ],
+  "relevance_score": 0.72,
+  "confidence": 0.65,
+  "status": "published",
+  "tech_stack": [],
+  "innovation_point": "提出将编程语言理论的形式化方法作为AI代码生成可验证性与可靠性的理论基础。",
+  "author": "Lobsters AI/ML",
+  "updated_at": "2026-12-30T15:48:56.032193+00:00"
+}

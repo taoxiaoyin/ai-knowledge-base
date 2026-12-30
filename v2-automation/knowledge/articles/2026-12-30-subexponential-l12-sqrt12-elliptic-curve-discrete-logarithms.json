@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-018",
+  "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+  "source": "rss:Lobsters AI/ML",
+  "source_url": "https://hexagonmath.org/pdf/2612.02490v1",
+  "collected_at": "2026-12-30T15:48:07.440859+00:00",
+  "published_at": "2026-12-30T15:48:07.440859+00:00",
+  "summary": "该内容探讨了椭圆曲线离散对数问题（ECDLP）的亚指数时间算法，标题提及 L[1/2, sqrt(12)] 复杂度，属于密码学与计算数论领域的研究。其创新点可能在于改进了特定椭圆曲线上的离散对数求解效率，但未涉及人工智能或大语言模型技术。适用场景主要为密码学安全性分析，与 AI/LLM/Agent 领域无直接关联。",
+  "tags": [
+    "research-paper",
+    "security"
+  ],
+  "relevance_score": 0.05,
+  "confidence": 0.85,
+  "status": "published",
+  "tech_stack": [],
+  "innovation_point": "提出针对特定椭圆曲线的亚指数离散对数求解算法，提升密码分析效率。",
+  "author": "Lobsters AI/ML",
+  "updated_at": "2026-12-30T15:48:56.032246+00:00"
+}

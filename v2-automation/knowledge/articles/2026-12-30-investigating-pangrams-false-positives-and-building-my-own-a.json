@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261230-012",
+  "title": "Investigating Pangram's false positives and building my own AI detector",
+  "source": "rss:Lobsters AI/ML",
+  "source_url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+  "collected_at": "2026-12-30T15:48:07.440841+00:00",
+  "published_at": "2026-12-30T15:48:07.440841+00:00",
+  "summary": "该文章调查了 Pangram AI 检测器的误报问题，并分享了作者从零构建自己的 AI 文本检测器的过程。内容涵盖检测器误判案例分析、特征工程与模型设计思路，以及实际部署中的挑战。适用于需要评估 AI 生成内容检测可靠性、或希望自建检测工具的研究者与开发者。",
+  "tags": [
+    "evaluation",
+    "llm",
+    "open-source",
+    "research-paper"
+  ],
+  "relevance_score": 0.82,
+  "confidence": 0.75,
+  "status": "published",
+  "tech_stack": [
+    "python"
+  ],
+  "innovation_point": "通过复现并分析 Pangram 的误报案例，提出自建 AI 文本检测器的可行方案与改进思路。",
+  "author": "Lobsters AI/ML",
+  "updated_at": "2026-12-30T15:48:56.032197+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261230-008",
+  "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
+  "source": "rss:Lobsters AI/ML",
+  "source_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+  "collected_at": "2026-12-30T15:48:07.440829+00:00",
+  "published_at": "2026-12-30T15:48:07.440829+00:00",
+  "summary": "该文以 Grug 风格（一种反讽式的开发者文化叙事）讨论 AI 辅助开发中的 LLM 附录问题，核心在于揭示开发者在使用 LLM 进行代码生成时常见的认知偏差与工程陷阱，并提出以简单、可验证的实践替代过度依赖模型输出的做法。创新点在于用幽默的叙事框架将 LLM 辅助编程的局限性与最佳实践具象化，适用于日常 AI 辅助编码、代码审查以及团队内 LLM 使用规范的制定场景。",
+  "tags": [
+    "llm",
+    "code-generation",
+    "prompt-engineering",
+    "tutorial"
+  ],
+  "relevance_score": 0.72,
+  "confidence": 0.62,
+  "status": "published",
+  "tech_stack": [],
+  "innovation_point": "以 Grug 文化叙事将 LLM 辅助开发的认知偏差与工程陷阱具象化，强调简单可验证的实践优于盲目信任模型输出。",
+  "author": "Lobsters AI/ML",
+  "updated_at": "2026-12-30T15:48:56.032174+00:00"
+}
