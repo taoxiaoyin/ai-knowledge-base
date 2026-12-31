@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261231-003",
+  "title": "Shrooms.md – recreational drugs for your agent",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://github.com/xraymemory/shrooms.md",
+  "collected_at": "2026-12-31T15:55:20.555026+00:00",
+  "published_at": "2026-12-31T15:55:20.555026+00:00",
+  "summary": "Shrooms.md 是一个面向 AI Agent 的开源项目，以“娱乐性药物”为隐喻，为智能体提供可注入的“状态改变”模块，可能通过提示词或工具调用模拟情绪、认知偏差等行为变化。其创新点在于将 Agent 的行为调节抽象为可插拔的“药物”配置，探索非理性或非常规状态下的 Agent 表现，适用于 Agent 行为研究、角色扮演、创意生成及鲁棒性测试等场景。",
+  "tags": [
+    "agent",
+    "llm",
+    "prompt-engineering",
+    "open-source",
+    "tool-use"
+  ],
+  "relevance_score": 0.82,
+  "confidence": 0.72,
+  "status": "published",
+  "tech_stack": [
+    "markdown",
+    "llm"
+  ],
+  "innovation_point": "以“药物”隐喻为 Agent 提供可插拔的状态调节模块，探索非常规认知状态下的智能体行为。",
+  "author": "Hacker News (Best)",
+  "updated_at": "2026-12-31T15:56:16.728734+00:00"
+}

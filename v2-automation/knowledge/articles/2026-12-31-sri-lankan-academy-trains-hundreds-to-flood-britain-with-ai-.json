@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261231-001",
+  "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+  "collected_at": "2026-12-31T15:55:20.554989+00:00",
+  "published_at": "2026-12-31T15:55:20.554989+00:00",
+  "summary": "该报道揭露斯里兰卡一个所谓“学院”大规模培训人员，利用AI生成仇恨内容并针对英国社交平台进行协同传播。核心在于展示生成式AI被滥用于信息战和仇恨言论生产的组织化模式，涉及内容自动化生成、账号批量运营和跨地域协同。此类现象适用于AI安全、内容审核、虚假信息检测和平台治理等场景，凸显了AI技术滥用带来的社会风险与监管挑战。",
+  "tags": [
+    "security",
+    "llm",
+    "deployment"
+  ],
+  "relevance_score": 0.75,
+  "confidence": 0.85,
+  "status": "published",
+  "tech_stack": [],
+  "innovation_point": "揭示了AI生成内容被组织化用于跨境仇恨言论传播的新型滥用模式，而非技术本身创新。",
+  "author": "Hacker News (Best)",
+  "updated_at": "2026-12-31T15:56:16.728694+00:00"
+}
