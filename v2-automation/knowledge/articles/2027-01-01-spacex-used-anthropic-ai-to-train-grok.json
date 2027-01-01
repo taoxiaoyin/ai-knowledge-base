@@ -1,0 +1,26 @@
+{
+  "id": "rss-20270101-002",
+  "title": "SpaceX used Anthropic AI to train Grok",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "collected_at": "2027-01-01T16:16:09.444801+00:00",
+  "published_at": "2027-01-01T16:16:09.444801+00:00",
+  "summary": "该内容源自 Hacker News 讨论，标题指出 SpaceX 使用 Anthropic 的 AI 模型来训练 Grok（xAI 的大语言模型）。核心信息涉及跨厂商的模型蒸馏或数据生成技术，即利用竞争对手的模型输出作为训练信号，以提升目标模型的推理或对话能力。此类方法在 LLM 训练中常见，适用于资源有限或需要快速迭代的模型开发场景，但也引发关于模型使用条款与知识产权的讨论。",
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "dataset",
+    "evaluation"
+  ],
+  "relevance_score": 0.92,
+  "confidence": 0.75,
+  "status": "published",
+  "tech_stack": [
+    "python",
+    "pytorch",
+    "transformers"
+  ],
+  "innovation_point": "利用第三方商用大模型（Anthropic）的输出作为训练数据来蒸馏训练自有模型（Grok），体现了跨模型知识迁移的工程实践。",
+  "author": "Hacker News (Best)",
+  "updated_at": "2027-01-01T16:17:02.399339+00:00"
+}
